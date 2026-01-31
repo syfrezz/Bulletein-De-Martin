@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulletin De Martin</title>
+
+<style>
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+}
+
+/* Center image fully, no crop */
+.wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+}
+
+/* Buttons */
+.btn {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 12px 18px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    z-index: 10;
+}
+
+.next { right: 20px; }
+.prev { left: 20px; }
+
+.btn:hover {
+    background: rgba(0,0,0,0.85);
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <img src="page2.png" alt="Page 2">
+</div>
+
+<button class="btn prev" onclick="location.href='page1.html'">⟵ Prev</button>
+<button class="btn next" onclick="location.href='page3.html'">Next ⟶</button>
+
+</body>
+</html>
